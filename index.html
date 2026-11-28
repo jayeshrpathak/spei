@@ -388,6 +388,8 @@ function showAuth() {
 
 authForm.addEventListener("submit", function (e) {
   e.preventDefault();
+  console.log(getCurrentPassword());
+  console.log(passwordInput.value.trim());
   if (passwordInput.value.trim() === getCurrentPassword()) {
     showPortal();
   } else {
