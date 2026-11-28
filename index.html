@@ -356,15 +356,14 @@
   </div>
 
   <script>
-const AUTH_KEY = "spei_portal_unlocked";
-const REDIRECT_KEY = "spei_redirect_after_auth";
-
-function getTodayPassword() {
+function getCurrentPassword() {
   const now = new Date();
   const dd = String(now.getDate()).padStart(2, "0");
   const mm = String(now.getMonth() + 1).padStart(2, "0");
   const yyyy = now.getFullYear();
-  return `${dd}${mm}${yyyy}`;
+  const hh = String(now.getHours()).padStart(2, "0");
+  const min = String(now.getMinutes()).padStart(2, "0");
+  return `${dd}${mm}${yyyy}${hh}${min}`;
 }
 
 const authScreen = document.getElementById("auth-screen");
@@ -387,26 +386,10 @@ function showAuth() {
   passwordInput.focus();
 }
 
-function handleUnlocked() {
-  const redirectUrl = sessionStorage.getItem(REDIRECT_KEY);
-  if (redirectUrl) {
-    sessionStorage.removeItem(REDIRECT_KEY);
-    window.location.replace(redirectUrl);
-    return;
-  }
-  showPortal();
-}
-
-if (localStorage.getItem(AUTH_KEY) === getTodayPassword()) {
-  handleUnlocked();
-}
-
 authForm.addEventListener("submit", function (e) {
   e.preventDefault();
-  const todayPassword = getTodayPassword();
-  if (passwordInput.value.trim() === todayPassword) {
-    localStorage.setItem(AUTH_KEY, todayPassword);
-    handleUnlocked();
+  if (passwordInput.value.trim() === getCurrentPassword()) {
+    showPortal();
   } else {
     errorMsg.textContent = "Incorrect password. Please try again.";
     passwordInput.select();
@@ -414,8 +397,6 @@ authForm.addEventListener("submit", function (e) {
 });
 
 lockBtn.addEventListener("click", function () {
-  localStorage.removeItem(AUTH_KEY);
-  sessionStorage.removeItem(REDIRECT_KEY);
   showAuth();
 });
   </script>
