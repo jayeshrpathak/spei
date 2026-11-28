@@ -10,6 +10,9 @@
     return `${dd}${mm}${yyyy}`;
   }
 
+  alert(localStorage.getItem(AUTH_KEY));
+  alert(getTodayPassword());
+  
   if (localStorage.getItem(AUTH_KEY) !== getTodayPassword()) {
     sessionStorage.setItem(REDIRECT_KEY, window.location.href);
     const indexUrl = new URL("index.html", document.currentScript.src).href;
