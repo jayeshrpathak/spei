@@ -1,0 +1,18 @@
+Gedit, Ubuntu Calculator & GIMP - Practical Solutions (Part 19)
+================================================================
+
+1. Gedit File Operations:
+   - first.txt  : Contains a paragraph about cricket ('cricket' occurs 4 times).
+   - second.txt : Contains a paragraph about football ('football' occurs 4 times).
+   - first_replaced.txt : Result after replacing 'cricket' with 'football' (Ctrl+H -> Replace All).
+
+2. Ubuntu Calculator Results:
+   (a) (1200 * 30) / 50 - 100 = 36000 / 50 - 100 = 720 - 100 = 620
+   (b) Hypotenuse c = sqrt(a^2 + b^2). Example (a=3, b=4): sqrt(9+16) = 5
+   (c) Area of rectangle = L * W. Example (L=12, W=8): 12 * 8 = 96
+
+3. GIMP Tasks:
+   (a) Extract single person : Free Select / Foreground Select -> Enter -> Ctrl+C -> Edit -> Paste As -> New Image.
+   (b) Invert an image       : Colors -> Invert.
+   (c) Convert to grayscale  : Image -> Mode -> Grayscale.
+   (d) Draw & export JPEG    : File -> New -> draw & Bucket Fill -> File -> Export As -> .jpg (sample_drawing.jpg included).

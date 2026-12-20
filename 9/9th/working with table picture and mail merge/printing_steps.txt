@@ -1,0 +1,7 @@
+Exercise 8: How to Print a Document in LibreOffice / OpenOffice Writer
+=======================================================================
+1. Open your document (e.g., EmployeeData.odt or MailMerge_ProductLaunch.odt).
+2. Click File -> Print... (or press Ctrl + P).
+3. Select your printer from the list.
+4. Choose Page Range (All Pages or specific pages) and Number of Copies.
+5. Check the preview on the left side and click OK / Print.

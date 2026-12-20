@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ubuntu Linux File Operations &amp; Shell Commands (Part 18)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 860px; margin: 24px auto; padding: 0 16px; background: #f4f7fa; color: #222; line-height: 1.55; }
+    h1 { text-align: center; color: #1F4E78; }
+    .card { background: #fff; border: 1px solid #d0d7de; border-radius: 10px; padding: 20px; margin-bottom: 22px; }
+    h2 { color: #1F4E78; margin-top: 0; font-size: 19px; }
+    h3 { color: #2c5282; margin-bottom: 6px; font-size: 15px; }
+    pre { background: #1e293b; color: #f8fafc; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: 14px; }
+    code { background: #eef2f6; padding: 2px 5px; border-radius: 4px; font-family: Consolas, monospace; }
+    ol, ul { margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Ubuntu Linux &ndash; GNOME UI &amp; Shell Commands</h1>
+
+  <div class="card">
+    <h2>1. File Operations through GNOME Desktop UI</h2>
+    <h3>(a) Create a new text file named <code>test.txt</code> and store it in the home directory</h3>
+    <ol>
+      <li>Open <b>Text Editor</b> (gedit / GNOME Text Editor) from the <b>Activities</b> menu or Dock.</li>
+      <li>Type any sample text you want inside the editor.</li>
+      <li>Click <b>Save</b> (or press <code>Ctrl + S</code>).</li>
+      <li>Select your <b>Home</b> directory (e.g., <code>/home/username</code>), type the filename <code>test.txt</code>, and click <b>Save</b>.</li>
+    </ol>
+    <h3>(b) Move <code>test.txt</code> from the home directory to the Documents directory</h3>
+    <ol>
+      <li>Open <b>Files</b> (Nautilus file manager) from the Dock.</li>
+      <li>Locate <code>test.txt</code> in your <b>Home</b> directory.</li>
+      <li>Right-click <code>test.txt</code> and select <b>Cut</b> (or press <code>Ctrl + X</code>).</li>
+      <li>Open the <b>Documents</b> folder in the left sidebar.</li>
+      <li>Right-click inside the empty area and select <b>Paste</b> (or press <code>Ctrl + V</code>).</li>
+    </ol>
+    <p><i>Alternative:</i> You can also simply drag and drop <code>test.txt</code> onto <b>Documents</b> in the left sidebar.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Ubuntu Shell Commands (Directory, File, Permissions, Rename)</h2>
+    <pre># (a) Create a new directory
+mkdir myfolder
+
+# (b) Create a new file named 'abc'
+touch abc
+
+# (c) Check permissions of the file
+ls -l abc
+
+# (d) Rename the file 'abc' to 'xyz'
+mv abc xyz</pre>
+  </div>
+
+  <div class="card">
+    <h2>3. Ubuntu Shell Commands (Create, Copy, Move)</h2>
+    <pre># (a) Create a file named 'test.txt'
+touch test.txt
+
+# (b) Create a copy of 'test.txt' under the 'Documents' directory
+cp test.txt ~/Documents/
+
+# (c) Create a new directory 'Project'
+mkdir Project
+
+# (d) Move the file 'test.txt' under the directory 'Project'
+mv test.txt Project/</pre>
+  </div>
+</body>
+</html>

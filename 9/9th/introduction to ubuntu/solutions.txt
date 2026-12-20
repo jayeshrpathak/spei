@@ -1,0 +1,26 @@
+Ubuntu Linux - GNOME UI & Shell Commands (Part 18)
+==================================================
+
+1. File operations through GNOME Desktop UI:
+   a. Create 'test.txt' in Home directory:
+      - Open Text Editor -> type text -> Save (Ctrl+S) -> choose Home folder -> name 'test.txt' -> Save.
+   b. Move 'test.txt' from Home to Documents:
+      - Open Files (Nautilus) -> Home -> right-click 'test.txt' -> Cut (Ctrl+X).
+      - Open Documents -> right-click empty space -> Paste (Ctrl+V).
+
+2. Ubuntu Shell Commands (Task 2):
+   a. mkdir myfolder
+   b. touch abc
+   c. ls -l abc
+   d. mv abc xyz
+
+3. Ubuntu Shell Commands (Task 3):
+   a. touch test.txt
+   b. cp test.txt ~/Documents/
+   c. mkdir Project
+   d. mv test.txt Project/
+
+Running the included scripts in Ubuntu Terminal:
+   chmod +x task2_commands.sh task3_commands.sh
+   ./task2_commands.sh
+   ./task3_commands.sh

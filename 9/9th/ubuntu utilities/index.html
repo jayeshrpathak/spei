@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gedit, Ubuntu Calculator &amp; GIMP Exercises (Part 19)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 880px; margin: 24px auto; padding: 0 16px; background: #f4f7fa; color: #222; line-height: 1.55; }
+    h1 { text-align: center; color: #1F4E78; }
+    .card { background: #fff; border: 1px solid #d0d7de; border-radius: 10px; padding: 20px; margin-bottom: 22px; }
+    h2 { color: #1F4E78; margin-top: 0; font-size: 19px; }
+    h3 { color: #2c5282; margin-bottom: 6px; font-size: 15px; }
+    code { background: #eef2f6; padding: 2px 5px; border-radius: 4px; font-family: Consolas, monospace; }
+    .result { background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 10px 14px; margin: 10px 0; }
+    img { max-width: 460px; border: 1px solid #ccc; border-radius: 6px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Gedit, Ubuntu Calculator &amp; GIMP &ndash; Practical Guide</h1>
+
+  <div class="card">
+    <h2>1. File Operations Using Gedit</h2>
+    <ol>
+      <li><b>Create two text files (<code>first.txt</code> and <code>second.txt</code>):</b>
+        Open Gedit, save the first tab as <code>first.txt</code> and create a new tab (<code>Ctrl+T</code>) saved as <code>second.txt</code>.
+        (Note: the worksheet writes <code>second.text</code>; both files are included inside this ZIP.)</li>
+      <li><b>Open both files in separate tabs:</b> Use <b>Open</b> (<code>Ctrl+O</code>) to open both files so each appears in its own tab at the top of Gedit.</li>
+      <li><b>Paragraphs:</b> Ready-to-use paragraphs about cricket (<code>first.txt</code>) and football (<code>second.txt</code>) are included in the ZIP.</li>
+      <li><b>Count word occurrences:</b>
+        Press <code>Ctrl+F</code>, type <code>cricket</code> in <code>first.txt</code> (appears <b>4 times</b>), and <code>football</code> in <code>second.txt</code> (appears <b>4 times</b>).</li>
+      <li><b>Find and Replace:</b>
+        In <code>first.txt</code>, press <code>Ctrl+H</code>, set <i>Search for</i> to <code>cricket</code> and <i>Replace with</i> to <code>football</code>, then click <b>Replace All</b>.
+        The updated output is saved in <code>first_replaced.txt</code>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>2. Ubuntu Calculator Tasks</h2>
+    <h3>(a) Calculate <code>(1200*30)/50-100</code></h3>
+    <div class="result">
+      (1200 &times; 30) &divide; 50 &minus; 100 = 36000 &divide; 50 &minus; 100 = 720 &minus; 100 = <b>620</b>
+    </div>
+
+    <h3>(b) Hypotenuse of a Right Triangle (Pythagoras Formula)</h3>
+    <div class="result">
+      Formula: <code>c = &radic;(a&sup2; + b&sup2;)</code><br>
+      Example (a = 3, b = 4): <code>&radic;(3&sup2; + 4&sup2;) = &radic;(9 + 16) = &radic;25</code> = <b>5</b>
+    </div>
+
+    <h3>(c) Area of a Rectangle</h3>
+    <div class="result">
+      Formula: <code>Area = Length &times; Width</code><br>
+      Example (Length = 12, Width = 8): <code>12 &times; 8</code> = <b>96</b> sq. units
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. GIMP Image Editing Tasks</h2>
+    <h3>(a) Extract a single person from a group photo</h3>
+    <ol>
+      <li>Open the group photo in GIMP (<b>File &rarr; Open...</b>).</li>
+      <li>Select the <b>Free Select Tool (Lasso)</b> or <b>Foreground Select Tool</b> from the toolbox.</li>
+      <li>Trace carefully around the single person and press <code>Enter</code>.</li>
+      <li>Press <code>Ctrl+C</code> to copy, then go to <b>Edit &rarr; Paste As &rarr; New Image</b>.</li>
+      <li>Export the extracted person using <b>File &rarr; Export As...</b>.</li>
+    </ol>
+
+    <h3>(b) Invert an image</h3>
+    <p>Open the image in GIMP and click <b>Colors &rarr; Invert</b>. Export the result via <b>File &rarr; Export As...</b>.</p>
+
+    <h3>(c) Convert a color image into grayscale</h3>
+    <p>Open the color image in GIMP and click <b>Image &rarr; Mode &rarr; Grayscale</b>. Export via <b>File &rarr; Export As...</b>.</p>
+
+    <h3>(d) Draw an image, fill colors, and export as JPEG</h3>
+    <ol>
+      <li>Create a new canvas: <b>File &rarr; New...</b> (e.g., 800 &times; 600 px).</li>
+      <li>Use the <b>Rectangle Select</b>, <b>Ellipse Select</b>, <b>Pencil/Brush</b>, and <b>Bucket Fill Tool</b> to draw and fill colors.</li>
+      <li>Click <b>File &rarr; Export As...</b>, name it <code>sample_drawing.jpg</code>, choose <b>JPEG image</b>, and click <b>Export</b>.</li>
+    </ol>
+    <p><b>Sample JPEG drawing included in this ZIP:</b></p>
+    <img src="sample_drawing.jpg" alt="Sample Colored Drawing JPEG">
+  </div>
+</body>
+</html>

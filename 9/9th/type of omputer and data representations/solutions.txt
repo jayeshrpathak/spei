@@ -1,0 +1,49 @@
+Computer Fundamentals - Practical Exercises (Part 17)
+=====================================================
+
+1. Calculator (Programmer Mode) - Decimal 50:
+   - DEC (Decimal)     : 50
+   - BIN (Binary)      : 110010
+   - OCT (Octal)       : 62
+   - HEX (Hexadecimal) : 32
+
+2. Convert Binary 11011 to Decimal:
+   11011_2 = (1 * 2^4) + (1 * 2^3) + (0 * 2^2) + (1 * 2^1) + (1 * 2^0)
+           = 16 + 8 + 0 + 2 + 1
+           = 27
+
+3. Decimal (0-15) to Binary Table:
+  Decimal | Binary (4-bit)
+  --------+---------------
+   0      |   0000
+   1      |   0001
+   2      |   0010
+   3      |   0011
+   4      |   0100
+   5      |   0101
+   6      |   0110
+   7      |   0111
+   8      |   1000
+   9      |   1001
+  10      |   1010
+  11      |   1011
+  12      |   1100
+  13      |   1101
+  14      |   1110
+  15      |   1111
+
+4. Hardware & Software:
+   Hardware (can see or touch):
+   1. Monitor
+   2. Keyboard
+   3. Mouse
+
+   Software (programs/applications):
+   1. Google Chrome (Web Browser)
+   2. OpenOffice Calc (Spreadsheet)
+   3. VS Code (Code Editor)
+
+5. MP3 Songs on a 32 GB Pen Drive (1 GB approx. 1,000 MB):
+   Total capacity = 32 GB * 1,000 MB/GB = 32,000 MB
+   Size per song  = 5 MB
+   Number of songs = 32,000 / 5 = 6,400 songs
