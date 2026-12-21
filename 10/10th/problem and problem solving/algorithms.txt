@@ -1,0 +1,104 @@
+Algorithms for Exercises 1 to 11
+================================
+
+1. Convert the given meters into centimeters
+Step 1: Start
+Step 2: Input length in meters (M)
+Step 3: Calculate CM = M * 100
+Step 4: Print CM
+Step 5: Stop
+
+2. Convert the given centigrade to Fahrenheit
+Step 1: Start
+Step 2: Input temperature in Centigrade (C)
+Step 3: Calculate F = (C * 9 / 5) + 32
+Step 4: Print F
+Step 5: Stop
+
+3. Find minimum of the given two numbers
+Step 1: Start
+Step 2: Input two numbers A and B
+Step 3: If A < B then
+            Print A is minimum
+        Else
+            Print B is minimum
+Step 4: Stop
+
+4. Find minimum of the given two numbers and check whether it is odd or even
+Step 1: Start
+Step 2: Input two numbers A and B
+Step 3: If A < B then MIN = A
+        Else MIN = B
+Step 4: If MIN % 2 == 0 then
+            Print MIN, "is Even"
+        Else
+            Print MIN, "is Odd"
+Step 5: Stop
+
+5. Find minimum of the given three numbers
+Step 1: Start
+Step 2: Input three numbers A, B, and C
+Step 3: If A < B then
+            If A < C then Print A
+            Else Print C
+        Else
+            If B < C then Print B
+            Else Print C
+Step 4: Stop
+
+6. Check whether a given number is divisible by another given number
+Step 1: Start
+Step 2: Input two numbers A and B (where B != 0)
+Step 3: If A % B == 0 then
+            Print A, "is divisible by", B
+        Else
+            Print A, "is not divisible by", B
+Step 4: Stop
+
+7. Find average of three numbers
+Step 1: Start
+Step 2: Input three numbers A, B, and C
+Step 3: Calculate AVG = (A + B + C) / 3
+Step 4: Print AVG
+Step 5: Stop
+
+8. Check whether the student has passed or failed
+Step 1: Start
+Step 2: Input total marks (M)
+Step 3: If M < 35 then
+            Print "Fail"
+        Else
+            Print "Pass"
+Step 4: Stop
+
+9. Find the grade obtained by a student
+Step 1: Start
+Step 2: Input total marks (M)
+Step 3: If M < 35 then
+            Print "Grade D"
+        Else if M <= 60 then
+            Print "Grade C"
+        Else if M <= 70 then
+            Print "Grade B"
+        Else
+            Print "Grade A"
+Step 4: Stop
+
+10. Calculate compound interest on loan amount Rs. X at rate R% for N years
+Step 1: Start
+Step 2: Input X (principal), R (annual interest rate %), and N (years)
+Step 3: Calculate A = X * (1 + R / 100)^N
+Step 4: Calculate CI = A - X
+Step 5: Print CI
+Step 6: Stop
+
+11. Find the summation of digits of a given number (e.g., 8327 -> 20)
+Step 1: Start
+Step 2: Input number N
+Step 3: Set SUM = 0
+Step 4: While N > 0 repeat:
+            D = N % 10
+            SUM = SUM + D
+            N = floor(N / 10)
+Step 5: Print SUM
+Step 6: Stop
