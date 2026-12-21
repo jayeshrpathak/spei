@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="160" viewBox="0 0 220 160">
+  <rect width="220" height="160" fill="#d4e6f1" stroke="#1a5276" stroke-width="6" rx="14"/>
+  <text x="50%" y="42%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1a5276">Family Gathering</text>
+  <text x="50%" y="62%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#333333">Memory 2</text>
+</svg>

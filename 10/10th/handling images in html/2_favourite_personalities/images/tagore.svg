@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#f5eef8" stroke="#5b2c6f" stroke-width="6" rx="14"/>
+  <text x="50%" y="42%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="33" font-weight="bold" fill="#5b2c6f">Rabindranath</text>
+  <text x="50%" y="62%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#333333">Tagore</text>
+</svg>

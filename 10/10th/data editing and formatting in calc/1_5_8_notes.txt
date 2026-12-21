@@ -1,0 +1,24 @@
+OpenOffice Calc - Notes for Exercises 1, 5, and 8
+=================================================
+
+Exercise 1: Save Calc document in another format
+1. Open your spreadsheet in OpenOffice Calc.
+2. Click File -> Save As...
+3. In "Save as type", choose another format such as CSV (.csv) or Microsoft Excel 97/2000/XP (.xls).
+4. Click Save and open the saved file in another program (e.g., Notepad for .csv or Excel for .xls).
+
+Exercise 5: Add your name to the dictionary
+1. Type your name in a Calc cell. If a red wavy underline appears:
+2. Right-click on the underlined name.
+3. Click "Add" -> "standard.dic" (or the custom dictionary).
+4. The red underline disappears permanently.
+
+Exercise 8: Notes on Sorting and Filtering (from Calc Help)
+- Sorting:
+  * Arranges data in ascending (A-Z, smallest to largest) or descending (Z-A, largest to smallest) order.
+  * Go to Data -> Sort... to sort by multiple columns (e.g., Sort by: City, Then by: Name).
+- Filtering:
+  * Temporarily hides rows that do not match specific criteria without deleting any data.
+  * AutoFilter (Data -> Filter -> AutoFilter) adds drop-down arrows on column headings.
+  * Standard Filter (Data -> Filter -> Standard Filter...) allows setting conditions such as:
+    Field name: Month of Birth | Condition: = | Value: August.

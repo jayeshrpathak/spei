@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>City Image Map</title>
+</head>
+<body bgcolor="#ffffff" text="#222222">
+    <center>
+        <h1><font color="#2c3e50">Interactive City Map</font></h1>
+        <p>Click on <b>School</b>, <b>Hospital</b>, <b>Park</b>, or <b>Library</b> inside the image map below:</p>
+        <img src="images/city_map.svg" alt="City Map" width="600" height="360" usemap="#citymap" border="2">
+        <map name="citymap">
+            <area shape="rect" coords="40,30,240,130" href="school.html" alt="School">
+            <area shape="rect" coords="360,30,560,130" href="hospital.html" alt="Hospital">
+            <area shape="circle" coords="140,280,60" href="park.html" alt="Park">
+            <area shape="rect" coords="360,230,560,330" href="library.html" alt="Library">
+        </map>
+    </center>
+</body>
+</html>

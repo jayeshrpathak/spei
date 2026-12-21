@@ -1,0 +1,19 @@
+Exercise 6: Spreadsheet Packages for Mobiles, iPhones, and iPads
+================================================================
+
+Popular spreadsheet applications available for Android phones, iPhones, and iPads:
+
+1. Microsoft Excel (Mobile / iOS / iPadOS)
+   - Supports .xlsx formulas, charts, pivot tables, and cloud sync via OneDrive.
+
+2. Google Sheets (Android / iOS / iPadOS)
+   - Free, cloud-based spreadsheet app with real-time collaboration and offline editing.
+
+3. Apple Numbers (iPhone & iPad)
+   - Apple's native spreadsheet app with templates, touch-friendly charts, and iCloud sync.
+
+4. Collabora Office / AndrOpen Office (Android & iOS)
+   - Open-source office suites based on LibreOffice / OpenOffice that open and edit .ods files directly.
+
+5. WPS Office / Polaris Office (Android & iOS)
+   - Lightweight multi-format mobile office suites supporting spreadsheets, documents, and presentations.
