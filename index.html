@@ -1,3 +1,6 @@
+Here is your updated `index.html` with the fixed password set to **`spei8782`**. Everything else (`localStorage` persistence and the Lock Portal button) remains the same.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -356,51 +359,51 @@
   </div>
 
   <script>
-function getCurrentPassword() {
-  const now = new Date();
-  const dd = String(now.getDate()).padStart(2, "0");
-  const mm = String(now.getMonth() + 1).padStart(2, "0");
-  const yyyy = now.getFullYear();
-  const hh = String(now.getHours()).padStart(2, "0");
-  const min = String(now.getMinutes()).padStart(2, "0");
-  return `${dd}${mm}${yyyy}${hh}${min}`;
-}
+    const AUTH_KEY = "spei_portal_unlocked";
+    const CORRECT_PASS = "spei8782";
 
-const authScreen = document.getElementById("auth-screen");
-const portalScreen = document.getElementById("portal-screen");
-const authForm = document.getElementById("auth-form");
-const passwordInput = document.getElementById("password-input");
-const errorMsg = document.getElementById("error-msg");
-const lockBtn = document.getElementById("lock-btn");
+    const authScreen = document.getElementById("auth-screen");
+    const portalScreen = document.getElementById("portal-screen");
+    const authForm = document.getElementById("auth-form");
+    const passwordInput = document.getElementById("password-input");
+    const errorMsg = document.getElementById("error-msg");
+    const lockBtn = document.getElementById("lock-btn");
 
-function showPortal() {
-  authScreen.style.display = "none";
-  portalScreen.style.display = "flex";
-}
+    function showPortal() {
+      authScreen.style.display = "none";
+      portalScreen.style.display = "flex";
+    }
 
-function showAuth() {
-  portalScreen.style.display = "none";
-  authScreen.style.display = "flex";
-  passwordInput.value = "";
-  errorMsg.textContent = "";
-  passwordInput.focus();
-}
+    function showAuth() {
+      portalScreen.style.display = "none";
+      authScreen.style.display = "flex";
+      passwordInput.value = "";
+      errorMsg.textContent = "";
+      passwordInput.focus();
+    }
 
-authForm.addEventListener("submit", function (e) {
-  e.preventDefault();
-  console.log(getCurrentPassword());
-  console.log(passwordInput.value.trim());
-  if (passwordInput.value.trim() === getCurrentPassword()) {
-    showPortal();
-  } else {
-    errorMsg.textContent = "Incorrect password. Please try again.";
-    passwordInput.select();
-  }
-});
+    // Check immediately on page load if this device is already unlocked
+    if (localStorage.getItem(AUTH_KEY) === "true") {
+      showPortal();
+    }
 
-lockBtn.addEventListener("click", function () {
-  showAuth();
-});
+    authForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (passwordInput.value.trim() === CORRECT_PASS) {
+        localStorage.setItem(AUTH_KEY, "true");
+        showPortal();
+      } else {
+        errorMsg.textContent = "Incorrect password. Please try again.";
+        passwordInput.select();
+      }
+    });
+
+    lockBtn.addEventListener("click", function () {
+      localStorage.removeItem(AUTH_KEY);
+      showAuth();
+    });
   </script>
 </body>
 </html>
+
+```
